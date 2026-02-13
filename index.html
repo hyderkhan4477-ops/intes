@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earn Online</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+    margin:0;
+}
+.container{
+    padding:20px;
+    max-width:400px;
+    margin:auto;
+}
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    margin-top:15px;
+    background:#00ff99;
+    color:black;
+    cursor:pointer;
+}
+.progress{
+    width:100%;
+    background:#ccc;
+    border-radius:20px;
+    margin:15px 0;
+}
+.progress-bar{
+    height:10px;
+    width:33%;
+    background:#00ff99;
+    border-radius:20px;
+    transition:0.5s;
+}
+.hidden{
+    display:none;
+}
+.offer-img{
+    width:100%;
+    max-width:350px;
+    border-radius:12px;
+    margin-top:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>💰 Earn $100 Today</h2>
+
+<div class="progress">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div id="step1">
+    <p>Do you want to earn money online?</p>
+    <button onclick="nextStep()">Yes, Continue</button>
+</div>
+
+<div id="step2" class="hidden">
+    <p>Select your earning goal:</p>
+    <button onclick="nextStep()">$50+</button>
+    <button onclick="nextStep()">$100+</button>
+</div>
+
+<div id="step3" class="hidden">
+    <h3>🎉 You Are Eligible!</h3>
+    <p>Click below to complete the final step.</p>
+
+    <!-- CATBOX IMAGES -->
+    <img src="https://files.catbox.moe/ll9z8n.png" class="offer-img">
+    <img src="https://files.catbox.moe/ll9z8n.png" class="offer-img">
+
+    <!-- ADSTERRA LINK -->
+    <a href="https://sandracismaboveaverage.com/bh6mehdv?key=ead834a88d7ab3b7386c233f62d6125b" target="_blank">
+        <button>Unlock Offer</button>
+    </a>
+</div>
+
+</div>
+
+<script>
+let step = 1;
+function nextStep(){
+    document.getElementById("step"+step).classList.add("hidden");
+    step++;
+    document.getElementById("step"+step).classList.remove("hidden");
+    document.getElementById("progressBar").style.width = (step*33)+"%";
+}
+</script>
+
+</body>
+</html>
